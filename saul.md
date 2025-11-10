@@ -1,0 +1,3 @@
+commint deneme
+yapılacaklar
+onaylama
